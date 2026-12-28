@@ -20,7 +20,7 @@ Entwicklung und Betrieb laufen über Claude Code (vorher Emergent).
 | `MONGO_URL` | ja | MongoDB-Connection-String |
 | `DB_NAME` | nein | Default `immo_traeum` |
 | `ANTHROPIC_API_KEY` | für Chat/KI-Kommentar | ohne Key: Chat meldet „nicht erreichbar", Bewertung nutzt Standardtext |
-| `ANTHROPIC_MODEL` | nein | Default `claude-opus-5-5` |
+| `ANTHROPIC_MODEL` | nein | Default `claude-opus-5-6` |
 | `ADMIN_PASSWORD` | für `/admin` | mind. 12 Zeichen |
 | `ADMIN_SESSION_SECRET` | für `/admin` | mind. 32 zufällige Zeichen (signiert das Sitzungs-Cookie) |
 | `CORS_ORIGINS` | nein | nur nötig, wenn die API von einer anderen Domain aufgerufen wird |

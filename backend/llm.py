@@ -7,7 +7,7 @@ from anthropic import AsyncAnthropic, APIConnectionError, APIStatusError, RateLi
 
 logger = logging.getLogger(__name__)
 
-MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-opus-5-5")
+MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-opus-5-6")
 # Chat answers are short and latency-sensitive → low effort is enough.
 EFFORT = os.environ.get("ANTHROPIC_EFFORT", "low")
 CHAT_MAX_TOKENS = 4096
